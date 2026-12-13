@@ -1,0 +1,55 @@
+:root {
+  --gold: #d4af37;
+  --gold-hover: #b8962e;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  scroll-behavior: smooth;
+}
+
+.text-gold {
+  color: var(--gold);
+}
+
+.tracking-wide {
+  letter-spacing: 1.5px;
+}
+
+.btn-gold {
+  background-color: var(--gold);
+  color: #111;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn-gold:hover {
+  background-color: var(--gold-hover);
+  color: #000;
+}
+
+/* Hero Banner */
+.hero-section {
+  min-height: 85vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.72)),
+              url('https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+}
+
+.hero-subtitle {
+  max-width: 650px;
+}
+
+/* Watch Cards */
+.watch-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.watch-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12) !important;
+}
+
+.watch-card img {
+  height: 240px;
+  object-fit: cover;
+}
